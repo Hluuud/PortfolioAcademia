@@ -1,0 +1,12 @@
+.rodape { position: relative; padding: calc(90 * var(--su)) 2.5vw 20px; border-top: 1px solid var(--fio); }
+.rodape__colunas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; max-width: 1200px; margin: 0 auto calc(90 * var(--su)); }
+.rodape__colunas h3 { margin-bottom: 10px; font: 500 13px var(--f-texto); letter-spacing: .12em; text-transform: uppercase; color: var(--apoio); }
+.rodape__colunas a { display: inline-block; padding: 6px 0; }
+.rodape__nome { display: flex; align-items: center; justify-content: space-between; font: 900 19vw/.8 var(--f-display); text-transform: uppercase; white-space: nowrap; }
+.vaga--rodape { width: .5em; }
+.rodape__c { margin-top: 24px; font-size: 13px; color: var(--apoio); }
+@media (max-width: 760px) {
+  .rodape { padding: 64px 16px 20px; }
+  .rodape__colunas { grid-template-columns: 1fr 1fr; gap: 28px 16px; margin-bottom: 56px; font-size: 15px; }
+  .rodape__colunas a { padding: 10px 0; }
+}

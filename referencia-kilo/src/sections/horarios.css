@@ -1,0 +1,23 @@
+.horarios { display: grid; grid-template-columns: 4fr 6fr; gap: calc(64 * var(--su)); align-items: start; }
+.horarios__lado { display: grid; gap: 24px; justify-items: start; }
+.horarios__lado p { color: var(--apoio); max-width: 34ch; }
+.vaga--cronometro { width: calc(330 * var(--su)); margin-top: calc(20 * var(--su)); }
+.abas { display: flex; border-bottom: 1px solid var(--fio); }
+.abas button { flex: 1; min-width: 0; min-height: 48px; border: 0; background: transparent; color: var(--apoio); font: 500 13px var(--f-texto); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: background .3s, color .3s; }
+.abas button[aria-selected='true'] { background: var(--acento); color: var(--sobre-acento); }
+.aulas { min-height: 360px; }
+.aula { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 14px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--fio); animation: fila .6s cubic-bezier(.19, 1, .22, 1) both; }
+.aula time { font: 850 28px/1 var(--f-display); }
+.aula b { display: block; font-weight: 500; }
+.aula small, .aula em { font-size: 13px; font-style: normal; color: var(--apoio); }
+@keyframes fila { from { opacity: 0; transform: translateY(12px); } }
+@media (max-width: 760px) {
+  .horarios { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .horarios__lado { position: relative; gap: 16px; }
+  .horarios__lado .titulo { padding-right: 96px; }
+  .vaga--cronometro { position: absolute; right: 0; top: -6px; width: 84px; margin: 0; }
+  .aula { grid-template-columns: 62px minmax(0, 1fr) auto; gap: 10px; }
+  .aula time { font-size: 23px; }
+  .abas button { font-size: 12px; letter-spacing: 0; padding: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .aula { animation: none; } }

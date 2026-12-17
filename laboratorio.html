@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Laboratório da peça</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #070707; overflow: hidden; --peca: #171718; --peca-luz: #ffffff; --peca-contra: #ffffff; --peca-halo: 1; }
+  canvas { width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script type="module">
+  import { criarPeca } from '/src/gl/peca.js'
+  import { FORMAS } from '/src/gl/formas.js'
+  import { POSES } from '/src/gl/poses.js'
+  const q = new URLSearchParams(location.search)
+  if (q.get('fundo')) document.body.style.background = '#' + q.get('fundo')
+  const peca = criarPeca(document.querySelector('canvas'))
+  const g = Math.PI / 180
+  const rot = (i) => [(+q.get('gx') || POSES[i][0]) * g, (+q.get('gy') || POSES[i][1]) * g, POSES[i][2] * g]
+  const quadro = () => {
+    peca.medir(); peca.limpar()
+    const w = innerWidth, h = innerHeight
+    if (q.has('mix')) {
+      const [a, b, t] = q.get('mix').split(',').map(Number)
+      peca.desenhar({ x: w / 2, y: h / 2, raio: h * 0.36, rot: rot(a), a, b, mix: t })
+    } else if (q.has('forma')) {
+      const i = +q.get('forma')
+      peca.desenhar({ x: w / 2, y: h / 2, raio: h * 0.4, rot: rot(i), a: i })
+    } else {
+      const s = w / 4
+      FORMAS.forEach((_, i) => peca.desenhar({ x: s * (i % 4 + 0.5), y: h / 2 * (Math.floor(i / 4) + 0.5), raio: Math.min(s, h / 2) * 0.4, rot: rot(i), a: i }))
+    }
+  }
+  quadro(); addEventListener('resize', quadro); setTimeout(quadro, 300)
+</script>
+</body>
+</html>

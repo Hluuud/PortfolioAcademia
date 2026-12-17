@@ -1,0 +1,17 @@
+@import '@fontsource-variable/big-shoulders-stencil';
+@import '@fontsource-variable/geist';
+@import './fontes.css';
+@import './tokens.css';
+@import './base.css';
+@import '../sections/botao.css';
+@import '../sections/barra.css';
+@import '../sections/hero.css';
+@import '../sections/manifesto.css';
+@import '../sections/modalidades.css';
+@import '../sections/estrutura.css';
+@import '../sections/planos.css';
+@import '../sections/horarios.css';
+@import '../sections/depoimentos.css';
+@import '../sections/duvidas.css';
+@import '../sections/contato.css';
+@import '../sections/rodape.css';

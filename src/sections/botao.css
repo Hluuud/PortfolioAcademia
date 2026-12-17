@@ -1,0 +1,15 @@
+.botao { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 24px; border: 1px solid var(--fio); border-radius: 0; background: transparent; color: var(--tinta); font: 500 13px/1.2 var(--f-texto); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: color .35s ease; }
+.botao::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--tinta); transform: translateY(101%); transition: transform .45s cubic-bezier(.19, 1, .22, 1); }
+.botao i, .elo i { font-style: normal; transition: transform .35s ease; }
+.botao--cheio { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+.botao--largo { width: 100%; }
+.botao:focus-visible::before { transform: none; }
+.botao:focus-visible { color: var(--fundo); }
+.elo { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+@media (hover: hover) {
+  html:not(.rolando) .botao:not(:disabled):hover { color: var(--fundo); }
+  html:not(.rolando) .botao:not(:disabled):hover::before { transform: none; }
+  html:not(.rolando) .botao:hover i, html:not(.rolando) .elo:hover i { transform: translateX(5px); }
+}
+.plano--destaque .botao--cheio::before { background: var(--sobre-destaque); }
+.plano--destaque .botao--cheio:hover, .plano--destaque .botao--cheio:focus-visible { color: var(--destaque) !important; }

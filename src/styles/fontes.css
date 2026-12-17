@@ -1,0 +1,9 @@
+/* Só a letra L, da Big Shoulders sem corte: no estêncil o pé do L fica solto. */
+@font-face {
+  font-family: 'Big Shoulders L';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../../node_modules/@fontsource-variable/big-shoulders/files/big-shoulders-latin-wght-normal.woff2) format('woff2');
+  unicode-range: U+004C, U+006C;
+}

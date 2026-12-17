@@ -1,0 +1,16 @@
+.duvidas { display: grid; grid-template-columns: 4fr 6fr; gap: calc(64 * var(--su)); align-items: start; }
+.duvidas__lado { display: grid; gap: calc(40 * var(--su)); justify-items: start; }
+.vaga--halter { width: calc(350 * var(--su)); }
+.duvidas__lista { border-top: 1px solid var(--fio); }
+.duvida { border-bottom: 1px solid var(--fio); }
+.duvida summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 68px; padding: 14px 0; cursor: pointer; list-style: none; font-size: max(16px, calc(19 * var(--su))); }
+.duvida summary::-webkit-details-marker { display: none; }
+.duvida summary::after { content: '+'; font: 500 26px/1 var(--f-texto); transition: transform .35s ease; }
+.duvida.aberta summary::after { transform: rotate(45deg); }
+.duvida > div { overflow: hidden; }
+.duvida p { padding: 0 40px 22px 0; color: var(--apoio); }
+@media (max-width: 760px) {
+  .duvidas { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .duvidas__lado { position: relative; }
+  .vaga--halter { position: absolute; right: 0; top: -6px; width: 92px; }
+}

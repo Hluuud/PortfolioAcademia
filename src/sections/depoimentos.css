@@ -1,0 +1,6 @@
+.depoimentos__falas { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(28 * var(--su)); }
+.depoimentos figure { border-top: 1px solid var(--fio); padding-top: 22px; display: grid; gap: 14px; align-content: start; }
+.aspas { font: 900 84px/.6 var(--f-display); color: var(--acento); padding-top: 22px; }
+.depoimentos blockquote { font-size: max(16px, calc(19 * var(--su))); }
+.depoimentos figcaption { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--apoio); }
+@media (max-width: 760px) { .depoimentos__falas { grid-template-columns: 1fr; gap: 34px; } }

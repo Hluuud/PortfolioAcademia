@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070707">
+  <title>Academia Mega Gym — Descalvado-SP</title>
+  <meta name="description" content="Academia Mega Gym, em Descalvado-SP. Desde 2018, moderna, completa e com acompanhamento profissional. Agende uma aula experimental.">
+  <link rel="icon" type="image/jpeg" href="/logo.jpg">
+  <script>
+    (() => {
+      const FUNDOS = { mono: '#070707', osso: '#ece8de', brasa: '#f01810', cobalto: '#1730d0' }
+      const h = document.documentElement, t = new URLSearchParams(location.search).get('tema')
+      if (FUNDOS[t]) {
+        h.dataset.tema = t
+        document.querySelector('meta[name=theme-color]').content = FUNDOS[t]
+      }
+      h.style.backgroundColor = FUNDOS[t] || '#070707'
+      h.classList.add('js')
+      window.__trava = setTimeout(() => h.classList.remove('js'), 4000)
+    })()
+  </script>
+  <style>.js .marco, .js .sobe { opacity: 0 }</style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <!-- @secao barra -->
+  <main>
+    <!-- @secao hero -->
+    <!-- @secao manifesto -->
+    <!-- @secao modalidades -->
+    <!-- @secao estrutura -->
+    <!-- @secao planos -->
+    <!-- @secao horarios -->
+    <!-- @secao depoimentos -->
+    <!-- @secao duvidas -->
+    <!-- @secao contato -->
+  </main>
+  <!-- @secao rodape -->
+  <canvas class="peca" aria-hidden="true"></canvas>
+</body>
+</html>

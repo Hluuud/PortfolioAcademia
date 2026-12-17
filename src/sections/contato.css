@@ -1,0 +1,25 @@
+.contato { display: grid; grid-template-columns: 1.15fr 1fr; gap: calc(64 * var(--su)); align-items: start; }
+.contato__lado { display: grid; gap: calc(48 * var(--su)); justify-items: start; }
+.vaga--contato { width: calc(340 * var(--su)); margin-left: calc(40 * var(--su)); }
+.pedido { display: grid; gap: 24px; min-width: 0; }
+.pedido > label { display: grid; gap: 8px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+.pedido input:not([type=radio]) { width: 100%; height: 52px; padding: 0 16px; border: 1px solid var(--fio); border-radius: 0; background: var(--cartao); color: var(--tinta); font: 400 16px var(--f-texto); letter-spacing: 0; }
+.pedido input[aria-invalid='true'] { border-color: #ff5a4f !important; }
+.erro { min-height: 1.3em; font-size: 13px; line-height: 1.3; letter-spacing: 0; text-transform: none; color: #ff5a4f; }
+html[data-tema='brasa'] .erro { color: var(--tinta); }
+.pedido fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.pedido legend { margin-bottom: 10px; padding: 0; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+.escolhas { display: flex; flex-wrap: wrap; gap: 8px; }
+.escolhas label { position: relative; flex: 1; }
+.escolhas input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.escolhas span { display: grid; place-items: center; min-height: 48px; padding: 8px; border: 1px solid var(--fio); font-size: 14px; text-align: center; pointer-events: none; transition: background .25s, color .25s; }
+.escolhas input:checked + span { background: var(--tinta); color: var(--fundo); }
+.escolhas input:focus-visible + span { outline: 2px solid var(--acento); outline-offset: 3px; }
+.pedido__ok:empty { display: none; }
+.pedido__ok { padding: 16px; border: 1px solid var(--acento); }
+@media (max-width: 760px) {
+  .contato { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .contato__lado { position: relative; gap: 0; }
+  .contato__lado .titulo { padding-right: 76px; font-size: min(34px, 8.6vw); }
+  .vaga--contato { position: absolute; right: -6px; top: -4px; width: 76px; margin: 0; }
+}

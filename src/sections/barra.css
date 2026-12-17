@@ -1,0 +1,10 @@
+.barra { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 24px; border-bottom: 1px solid transparent; transition: background .35s, border-color .35s; }
+.barra.fora { background: color-mix(in srgb, var(--fundo) 92%, transparent); border-color: var(--fio); }
+.barra__marca { display: flex; align-items: center; gap: .04em; min-height: 44px; font: 900 34px/1 var(--f-display); }
+.barra__logo { width: 44px; height: 44px; border-radius: 50%; margin-right: 8px; }
+.barra__nav { display: flex; gap: 4px; }
+.barra__nav a { padding: 12px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--apoio); background: linear-gradient(currentColor 0 0) 50% calc(100% - 7px) / 0 1px no-repeat; transition: color .3s, background-size .3s; }
+.barra__nav a.atual { color: var(--tinta); background-size: calc(100% - 24px) 1px; }
+.barra__botao { min-height: 44px; padding: 0 18px; }
+@media (max-width: 1080px) { .barra__nav { display: none; } }
+@media (max-width: 420px) { .barra__marca span { display: none; } .barra { padding: 10px 16px; gap: 10px; } .barra__botao { padding: 0 12px; letter-spacing: .06em; font-size: 12px; } }

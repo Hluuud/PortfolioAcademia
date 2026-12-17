@@ -1,0 +1,17 @@
+:root {
+  --fundo: #070707; --cartao: #111112; --tinta: #f2f0ea;
+  --apoio: color-mix(in srgb, var(--tinta) 62%, transparent);
+  --fio: color-mix(in srgb, var(--tinta) 20%, transparent);
+  --acento: #d7ff3d; --sobre-acento: #070707;
+  --destaque: #f2f0ea; --sobre-destaque: #070707;
+  --peca: #171718; --peca-luz: #ffffff; --peca-contra: #ffffff; --peca-halo: 1;
+  --f-display: 'Big Shoulders L', 'Big Shoulders Stencil Variable', sans-serif;
+  --f-texto: 'Geist Variable', system-ui, sans-serif;
+  --su: min(1px, calc(100vw / 1280));
+  --u: calc(min(100vw, 178svh) / 100);
+}
+html[data-tema='mono'] { --acento: #f2f0ea; --sobre-acento: #070707; }
+html[data-tema='osso'] { --fundo: #ece8de; --cartao: #e0dbce; --tinta: #111110; --acento: #111110; --sobre-acento: #ece8de; --destaque: #111110; --sobre-destaque: #ece8de; --peca-halo: 0; }
+html[data-tema='brasa'] { --fundo: #f01810; --cartao: #d9140d; --tinta: #0a0505; --acento: #0a0505; --sobre-acento: #f6eee6; --destaque: #0a0505; --sobre-destaque: #f6eee6; --peca-halo: 0; }
+html[data-tema='cobalto'] { --fundo: #1730d0; --cartao: #1228b4; --tinta: #f2f0ea; --peca-halo: 0; }
+@media (max-width: 760px) { :root { --su: 1px; } }

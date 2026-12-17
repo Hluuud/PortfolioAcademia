@@ -1,0 +1,12 @@
+.manifesto { min-height: 100svh; display: grid; align-items: center; padding: calc(110 * var(--su)) 24px; }
+.manifesto__caixa { max-width: 1200px; margin: 0 auto; }
+.manifesto__frase { font: 800 calc(66 * var(--su))/1 var(--f-display); text-transform: uppercase; }
+.vaga--capitular { float: left; width: 2.9em; margin: .02em .28em .06em 0; }
+.manifesto__frase b { font-weight: inherit; transition: opacity .35s ease; }
+.js .manifesto__frase b { opacity: .14; }
+.js .manifesto__frase b.acesa { opacity: 1; }
+@media (max-width: 760px) {
+  .manifesto { min-height: 0; padding: 96px 20px; }
+  .manifesto__frase { font-size: min(36px, 9.4vw); }
+  .vaga--capitular { width: 2.7em; }
+}
